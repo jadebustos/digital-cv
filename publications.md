@@ -1,8 +1,9 @@
 ## 📜 Publications
 
 You can check my publication profile at:
-    - [Red Hat Blog](https://www.redhat.com/en/authors/jose-angel-de-bustos-perez)
-    - [Red Hat Developer's Blog](https://developers.redhat.com/author/jose-angel-de-bustos)
+
+- [Red Hat Blog](https://www.redhat.com/en/authors/jose-angel-de-bustos-perez)
+- [Red Hat Developer's Blog](https://developers.redhat.com/author/jose-angel-de-bustos)
 
 My current publications:
 
