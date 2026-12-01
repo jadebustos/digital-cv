@@ -1,5 +1,10 @@
 ## 📜 Publications
 
+You can check my publication profile at:
+    - [Red Hat Blog](https://www.redhat.com/en/authors/jose-angel-de-bustos-perez)
+    - [Red Hat Developer's Blog](https://developers.redhat.com/author/jose-angel-de-bustos)
+
+- 🇬🇧 Writing a book about photography (WIP).
 - 🇬🇧,🇪🇸  Cowriting a book about Galois Theory (WIP).
 - 🇬🇧 [Strengthening Spain's digital sovereignty: Red Hat Enterprise Linux achieves top-tier ENS security certification](https://www.redhat.com/en/blog/strengthening-spains-digital-sovereignty-red-hat-enterprise-linux-achieves-top-tier-ens-security-certification), March 2026.
 - 🇪🇸 [Strengthening Spain's digital sovereignty: Red Hat Enterprise Linux achieves top-tier ENS security certification](https://www.redhat.com/es/blog/reforzando-la-soberania-digital-de-espana-red-hat-enterprise-linux-alcanza-el-nivel-mas-alto-de-la-certificacion-de-seguridad-ens), March 2026.
